@@ -16,3 +16,7 @@
 html{scroll-padding-top:64px}
 .topbar{position:sticky;top:0;z-index:10;height:64px;background:var(--bg);box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax)}
 @media(max-width:760px){html{scroll-padding-top:56px}.topbar{height:56px}}
+
+@media (max-width: 760px) {
+  .hero-foot { margin-top: 0; }
+}
