@@ -4,10 +4,15 @@
 .project-row .project-link{display:inline-block;margin-top:16px;font-size:11px}
 
 /* Hero photo */
-.hero-photo{align-self:center;justify-self:center;width:100%;max-width:440px;border-bottom:1px solid var(--line);background:radial-gradient(circle at 50% 45%,#a4d45a26,transparent 65%)}
+.hero-photo{align-self:center;justify-self:center;width:100%;max-width:340px;border-bottom:1px solid var(--line);background:radial-gradient(circle at 50% 45%,#a4d45a26,transparent 65%)}
 .hero-photo img{display:block;width:100%;height:auto}
 
 /* Readability */
 .project-row p,.research-card p:not(.eyebrow),.project-desc,.work-intro>p,.contact>p:not(.eyebrow){font-size:14px}
 .project-meta,.eyebrow,.tags span,.video-caption span,.facts small,.cap-list small,.socials a{font-size:11px}
-@media(max-width:760px){.hero-photo{max-width:320px;margin-top:30px}}
+@media(max-width:760px){.hero-photo{max-width:240px;margin-top:30px}}
+
+/* Sticky header */
+html{scroll-padding-top:64px}
+.topbar{position:sticky;top:0;z-index:10;height:64px;background:var(--bg);box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax)}
+@media(max-width:760px){html{scroll-padding-top:56px}.topbar{height:56px}}
